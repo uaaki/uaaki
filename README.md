@@ -1,49 +1,39 @@
 <!-- =========================================================
-     1. HEADER BANNER (Soft Slate Monochrome)
+     1. HEADER BANNER (Warm Dark Charcoal & Muted Amber)
      ========================================================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181b,100:27272a&height=180&section=header&text=uaaki&fontSize=64&fontColor=e4e4e7&fontAlignY=38&desc=Game%20Dev%20%C2%B7%20Minecraft%20Server%20%C2%B7%20YouTube%20%C2%B7%20Video%20Editing&descSize=15&descAlignY=62&animation=fadeIn" width="100%" alt="uaaki header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181b,65:27272a,100:78350f&height=190&section=header&text=uaaki&fontSize=66&fontColor=fef3c7&fontAlignY=38&desc=Game%20Dev%20%C2%B7%20Minecraft%20Server%20%C2%B7%20YouTube%20%C2%B7%20Video%20Editing&descSize=15&descAlignY=62&animation=fadeIn" width="100%" alt="uaaki header" />
 </div>
 
 <!-- =========================================================
-     2. INTRO & TYPING ANIMATION
+     2. INTRO, TYPING ANIMATION & CONTACT
      ========================================================= -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=D4D4D8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+uaaki.;Game+Dev+%26+Minecraft+JE+Server+Creator;Building+tools%2C+games+%26+video+contents." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1100&color=FBBF24&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+uaaki.;Game+Dev+%26+Minecraft+JE+Server+Creator;Building+tools%2C+games+%26+video+contents." alt="Typing SVG" />
   </a>
 
   <p>
     Building games, Minecraft servers, web tools, and video content.<br />
-    <sub>I enjoy turning ideas into playable experiences and sharing them with others.</sub>
+    <sub>Turning ideas into playable experiences and sharing them with the community.</sub>
   </p>
 
-  <img src="https://komarev.com/ghpvc/?username=uaaki&label=Views&color=27272a&style=flat-square" alt="Profile Views" />
-</div>
+  <!-- Channel Badges (Dark base + muted signature icon colors) -->
+  <p>
+    <!-- TODO: Replace the href="" URLs with your actual channel/invite links -->
+    <a href="https://youtube.com/@uaaki" target="_blank">
+      <img src="https://img.shields.io/badge/YouTube-1c1917?style=for-the-badge&logo=youtube&logoColor=f87171" alt="YouTube" />
+    </a>
+    <a href="https://x.com/uaaki" target="_blank">
+      <img src="https://img.shields.io/badge/X_(Twitter)-1c1917?style=for-the-badge&logo=x&logoColor=f4f4f5" alt="X" />
+    </a>
+    <a href="https://discord.gg/YOUR_INVITE_CODE" target="_blank">
+      <img src="https://img.shields.io/badge/Discord-1c1917?style=for-the-badge&logo=discord&logoColor=c084fc" alt="Discord" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=uaaki&label=Views&color=292524&style=for-the-badge" alt="Profile Views" />
+  </p>
 
-<br />
-
-<!-- =========================================================
-     3. CONTACT ME & OFFICIAL CHANNELS (Unified Dark Badges)
-     ========================================================= -->
-<div align="center">
-
-### Contact & Channels
-
-<!-- TODO: Replace the href="" URLs with your actual channel/invite links -->
-<a href="https://youtube.com/@uaaki" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-27272a?style=for-the-badge&logo=youtube&logoColor=e4e4e7" alt="YouTube" />
-</a>
-<a href="https://x.com/uaak_i" target="_blank">
-  <img src="https://img.shields.io/badge/X_(Twitter)-27272a?style=for-the-badge&logo=x&logoColor=e4e4e7" alt="X" />
-</a>
-<a href="https://discord.gg/YOUR_INVITE_CODE" target="_blank">
-  <img src="https://img.shields.io/badge/Discord-27272a?style=for-the-badge&logo=discord&logoColor=e4e4e7" alt="Discord" />
-</a>
-
-<br />
-<sub>For editing, commissions, or collaborations, feel free to reach out via X DM or Discord.</sub>
-
+  <sub>For editing, commissions, or collaborations, feel free to reach out via X DM or Discord.</sub>
 </div>
 
 <br />
@@ -66,6 +56,41 @@
 ---
 
 <!-- =========================================================
+     3. PROFILE SNAPSHOT (Code Card + Commit Streak)
+     ========================================================= -->
+## Profile Snapshot
+
+<table>
+  <tr>
+    <td width="52%" valign="top">
+
+```ts
+const uaaki = {
+  role: ["Game Dev", "MC Server Ops", "Creator"],
+  currently: "Building command-je & indie game",
+  stack: {
+    dev: ["Python", "TypeScript", "React", "Vite", "Godot"],
+    minecraft: ["Java Edition", "Commands", "Datapacks"],
+    video: ["Premiere Pro", "After Effects"],
+  },
+  contact: "X DM or Discord",
+};
+```
+
+</td>
+    <td width="48%" align="center" valign="middle">
+      <a href="https://git.io/streak-stats">
+        <img src="https://streak-stats.demolab.com?user=uaaki&background=18181b&border=292524&stroke=292524&ring=d97706&fire=f59e0b&currStreakNum=fef3c7&sideNums=e4e4e7&currStreakLabel=fbbf24&sideLabels=a1a1aa&dates=71717a&hide_border=true" alt="GitHub Streak" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+---
+
+<!-- =========================================================
      4. FEATURED PROJECTS
      ========================================================= -->
 ## Featured Projects
@@ -80,17 +105,17 @@
       </p>
       <p>
         <a href="https://github.com/uaaki/command-je" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-Repo-27272a?style=flat-square&logo=github&logoColor=e4e4e7" alt="GitHub Repo" />
+          <img src="https://img.shields.io/badge/GitHub-Repo-27272a?style=for-the-badge&logo=github&logoColor=f4f4f5" alt="GitHub Repo" />
         </a>
         <!-- TODO: Replace with your actual Live Demo URL -->
         <a href="https://uaaki.github.io/command-je" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-Visit-3f3f46?style=flat-square&logo=vercel&logoColor=e4e4e7" alt="Live Demo" />
+          <img src="https://img.shields.io/badge/Live_Demo-Visit-b45309?style=for-the-badge&logo=vercel&logoColor=fef3c7" alt="Live Demo" />
         </a>
       </p>
     </td>
     <td width="45%" align="center" valign="middle">
       <a href="https://github.com/uaaki/command-je" target="_blank">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=uaaki&repo=command-je&bg_color=18181b&title_color=e4e4e7&text_color=a1a1aa&icon_color=a1a1aa&hide_border=true" alt="command-je repo card" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=uaaki&repo=command-je&bg_color=18181b&title_color=fbbf24&text_color=d4d4d8&icon_color=f59e0b&hide_border=true" alt="command-je repo card" />
       </a>
     </td>
   </tr>
@@ -119,7 +144,7 @@
 
 | Game & Web Dev | Minecraft | Video & Editing |
 | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=py,ts,react,vite,godot&theme=dark" alt="Dev Stack" /> | <img src="https://img.shields.io/badge/Minecraft_JE-27272a?style=for-the-badge&logo=minecraft&logoColor=e4e4e7" alt="Minecraft JE" /> | <img src="https://skillicons.dev/icons?i=pr,ae&theme=dark" alt="Video Stack" /> |
+| <img src="https://skillicons.dev/icons?i=py,ts,react,vite,godot&theme=dark" alt="Dev Stack" /> | <img src="https://img.shields.io/badge/Minecraft_JE-292524?style=for-the-badge&logo=minecraft&logoColor=fbbf24" alt="Minecraft JE" /> | <img src="https://skillicons.dev/icons?i=pr,ae&theme=dark" alt="Video Stack" /> |
 | `Python` · `TypeScript` · `React`<br />`Vite` · `Godot Engine` | `Commands` · `Datapacks` · `Server Ops` | `Premiere Pro` · `After Effects` |
 
 </div>
@@ -129,13 +154,21 @@
 ---
 
 <!-- =========================================================
-     6. GITHUB ACTIVITY (Custom Muted Monochrome Palette)
+     6. ACHIEVEMENTS & GITHUB ACTIVITY
      ========================================================= -->
-## GitHub Activity
+## Achievements & GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=uaaki&show_icons=true&bg_color=18181b&title_color=e4e4e7&text_color=a1a1aa&icon_color=a1a1aa&hide_border=true&count_private=true" height="170" alt="uaaki GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uaaki&layout=compact&bg_color=18181b&title_color=e4e4e7&text_color=a1a1aa&hide_border=true" height="170" alt="Top Languages" />
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=uaaki&theme=gruvbox&no-bg=true&no-frame=true&column=6&margin-w=10" alt="uaaki trophies" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=uaaki&show_icons=true&bg_color=18181b&title_color=fbbf24&text_color=d4d4d8&icon_color=f59e0b&hide_border=true&count_private=true" height="170" alt="uaaki GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uaaki&layout=compact&bg_color=18181b&title_color=fbbf24&text_color=d4d4d8&hide_border=true" height="170" alt="Top Languages" />
 </div>
 
 <br />
@@ -144,6 +177,5 @@
      7. FOOTER BANNER
      ========================================================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181b,100:27272a&height=90&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181b,65:27272a,100:78350f&height=95&section=footer" width="100%" alt="footer" />
 </div>
-# uaaki
