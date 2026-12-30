@@ -25,8 +25,7 @@
     <a href="https://x.com/uaak_i" target="_blank">
       <img src="https://img.shields.io/badge/X_(Twitter)-18181b?style=for-the-badge&logo=x&logoColor=f4f4f5" alt="X" />
     </a>
-    <!-- TODO: 실제 디스코드 초대 링크로 변경하세요 -->
-    <a href="https://discord.gg/YOUR_INVITE_CODE" target="_blank">
+    <a href="https://discord.gg/xtV4yrSTK" target="_blank">
       <img src="https://img.shields.io/badge/Discord-18181b?style=for-the-badge&logo=discord&logoColor=c084fc" alt="Discord" />
     </a>
     <img src="https://komarev.com/ghpvc/?username=uaaki&label=VIEWS&color=27272a&style=for-the-badge" alt="Profile Views" />
