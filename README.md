@@ -1,21 +1,21 @@
 <!-- =========================================================
-     1. TOP LED PIXEL BANNER (Dark Slate + Amber LED)
+1. TOP LED PIXEL BANNER (Dark Slate + Amber LED)
      ========================================================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181b,100:27272a&height=135&section=header&text=uaaki&fontSize=56&fontColor=fbbf24&fontAlignY=42&desc=GAME%20DEV%20%C2%B7%20MC%20SERVER%20%C2%B7%20YOUTUBE%20%C2%B7%20VIDEO%20EDITING&descSize=13&descAlignY=70&animation=fadeIn" width="100%" alt="uaaki header" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181b,100:27272a&height=135&section=header&text=uaaki&fontSize=56&fontColor=fbbf24&fontAlignY=42&desc=GAME%20DEV%20%C2%B7%20MC%20SERVER%20%C2%B7%20APP%20DEV%20%C2%B7%20YOUTUBE&descSize=13&descAlignY=70&animation=fadeIn" width="100%" alt="uaaki header" />
 </div>
 
 <!-- =========================================================
-     2. HERO INTRO (Pixel LED + Channels)
+2. HERO INTRO (Pixel LED + Channels)
      ========================================================= -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=400&size=20&duration=2800&pause=1100&color=FBBF24&center=true&vCenter=true&width=520&height=36&lines=%5E%5E+Hi%2C+I'm+uaaki.;Game+Dev+%26+MC+JE+Creator.;Building+tools+%26+videos." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=400&size=20&duration=2800&pause=1100&color=FBBF24&center=true&vCenter=true&width=520&height=36&lines=%5E%5E+Hi%2C+I'm+uaaki.;Game+Dev+%26+MC+JE+Creator.;Building+tools%2C+apps+%26+videos." alt="Typing SVG" />
   </a>
 
   <p>
-    Building games, Minecraft Java Edition servers, web tools, and video content.<br />
-    <sub>Turning ideas into playable worlds and crisp visual stories.</sub>
+    Building games, Minecraft Java Edition servers, apps, and YouTube content.<br />
+    <sub>Turning ideas into playable worlds and useful tools.</sub>
   </p>
 
   <p>
@@ -31,18 +31,18 @@
     <img src="https://komarev.com/ghpvc/?username=uaaki&label=VIEWS&color=27272a&style=for-the-badge" alt="Profile Views" />
   </p>
 
-  <sub>💬 Editing, commissions, or collabs → X DM or Discord</sub>
+  <sub>💬 Collabs, feedback, or bug reports → X DM or Discord</sub>
 </div>
 
 <details>
   <summary><b>🇰🇷 [KR] 한국어 프로필 보기</b></summary>
   <br />
   <p>
-    안녕하세요, <b>uaaki</b>입니다. 게임 개발과 마인크래프트 서버 운영, 유튜브 콘텐츠 제작 및 영상 편집을 하고 있습니다.
+    안녕하세요, <b>으아악(uaaki)</b>입니다. 게임 개발과 마인크래프트 서버 운영, 앱 개발, 유튜브 콘텐츠를 만들고 있습니다.
   </p>
   <ul>
     <li><b>대표 프로젝트 — command-je:</b> 마인크래프트 JE 최신 버전 명령어 &amp; 게임룰 검색·비교 웹 툴</li>
-    <li><b>문의 안내:</b> 편집 · 외주 · 협업 문의는 X DM 또는 디스코드로 편하게 연락 주세요.</li>
+    <li><b>연락 안내:</b> 협업, 피드백, 버그 제보는 X DM 또는 디스코드로 편하게 연락 주세요.</li>
   </ul>
 </details>
 
@@ -51,7 +51,7 @@
 ---
 
 <!-- =========================================================
-     3. PLAYER STATUS (Pixel LED Specs + Code)
+3. PLAYER STATUS (Pixel LED Specs + Code)
      ========================================================= -->
 ## ▸ STATUS // PROFILE
 
@@ -61,12 +61,11 @@
 
 ```ts
 const uaaki = {
-  role: ["Game Dev", "MC Server Ops", "Creator"],
+  role: ["Game Dev", "MC Server Ops", "App Dev", "YouTuber"],
   currently: "Building command-je & indie game",
   stack: {
     dev: ["Python", "TypeScript", "Kotlin"],
     minecraft: ["Java Edition", "Commands", "Datapacks"],
-    video: ["Premiere Pro", "After Effects"],
   },
   contact: "X DM or Discord",
 };
@@ -78,7 +77,7 @@ const uaaki = {
       <ul>
         <li>Maintaining <b>command-je</b> for latest Minecraft JE updates</li>
         <li>Developing a new indie game in <b>Godot</b></li>
-        <li>Minecraft server projects &amp; YouTube video editing</li>
+        <li>Minecraft server projects, apps &amp; YouTube builds</li>
       </ul>
       <p><code>SIGNAL: [█████████░] ONLINE</code></p>
     </td>
@@ -90,7 +89,7 @@ const uaaki = {
 ---
 
 <!-- =========================================================
-     4. FEATURED PROJECTS
+4. FEATURED PROJECTS
      ========================================================= -->
 ## ▸ FEATURED // PROJECTS
 
@@ -120,9 +119,7 @@ const uaaki = {
   <summary><b>▸ UPCOMING BUILDS</b></summary>
   <br />
   <ul>
-    <li><b>Indie Game Project</b> — New game in development with Godot</li>
-    <li><b>Minecraft Server Pack</b> — Custom plugins, datapacks &amp; server tools</li>
-    <li><b>YouTube Code Archive</b> — Source code and assets featured in videos</li>
+    anything yet....
   </ul>
 </details>
 
@@ -131,16 +128,16 @@ const uaaki = {
 ---
 
 <!-- =========================================================
-     5. TECH & CREATIVE STACK
+5. TECH & CREATIVE STACK
      ========================================================= -->
 ## ▸ INVENTORY // STACK
 
 <div align="center">
 
-| `DEV` | `MINECRAFT` | `VIDEO` |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=py,ts,kotlin&theme=dark" alt="Dev Stack" /> | <img src="https://img.shields.io/badge/Minecraft_JE-27272a?style=for-the-badge&logo=minecraft&logoColor=fbbf24" alt="Minecraft JE" /> | <img src="https://skillicons.dev/icons?i=pr,ae&theme=dark" alt="Video Stack" /> |
-| `Python` · `TypeScript` · `Kotlin` | `Commands` · `Datapacks` · `Server Ops` | `Premiere Pro` · `After Effects` |
+| `DEV & APP` | `MINECRAFT` |
+| :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=py,ts,kotlin,godot&theme=dark" alt="Dev Stack" /> | <img src="https://img.shields.io/badge/Minecraft_JE-27272a?style=for-the-badge&logo=minecraft&logoColor=fbbf24" alt="Minecraft JE" /> |
+| `Python` · `TypeScript` · `Kotlin` · `Godot` | `Commands` · `Datapacks` · `Server Ops` |
 
 </div>
 
