@@ -2,7 +2,7 @@
 1. TOP LED PIXEL BANNER (Dark Slate + Amber LED)
      ========================================================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181b,100:27272a&height=135&section=header&text=uaaki&fontSize=56&fontColor=fbbf24&fontAlignY=42&desc=GAME%20DEV%20%C2%B7%20MC%20SERVER%20%C2%B7%20APP%20DEV%20%C2%B7%20YOUTUBE&descSize=13&descAlignY=70&animation=fadeIn" width="100%" alt="uaaki header" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181b,100:27272a&height=135&section=header&text=Aki&fontSize=56&fontColor=fbbf24&fontAlignY=42&desc=GAME%20DEV%20%C2%B7%20MC%20SERVER%20%C2%B7%20APP%20DEV%20%C2%B7%20YOUTUBE&descSize=13&descAlignY=70&animation=fadeIn" width="100%" alt="Aki header" />
 </div>
 
 <!-- =========================================================
@@ -10,7 +10,7 @@
      ========================================================= -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=400&size=20&duration=2800&pause=1100&color=FBBF24&center=true&vCenter=true&width=520&height=36&lines=%5E%5E+Hi%2C+I'm+uaaki.;Game+Dev+%26+MC+JE+Creator.;Building+tools%2C+apps+%26+videos." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=400&size=20&duration=2800&pause=1100&color=FBBF24&center=true&vCenter=true&width=520&height=36&lines=%5E%5E+Hi%2C+I'm+Aki.;Game+Dev+%26+MC+JE+Creator.;Building+tools%2C+apps+%26+videos." alt="Typing SVG" />
   </a>
 
   <p>
@@ -28,7 +28,7 @@
     <a href="https://discord.gg/xtV4yrSTK" target="_blank">
       <img src="https://img.shields.io/badge/Discord-18181b?style=for-the-badge&logo=discord&logoColor=c084fc" alt="Discord" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=uaaki&label=VIEWS&color=27272a&style=for-the-badge" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=Aki&label=VIEWS&color=27272a&style=for-the-badge" alt="Profile Views" />
   </p>
 
   <sub>💬 Collabs, feedback, or bug reports → X DM or Discord</sub>
@@ -38,7 +38,7 @@
   <summary><b>🇰🇷 [KR] 한국어 프로필 보기</b></summary>
   <br />
   <p>
-    안녕하세요, <b>으아악(uaaki)</b>입니다. 게임 개발과 마인크래프트 서버 운영, 앱 개발, 유튜브 콘텐츠를 만들고 있습니다.
+    안녕하세요, <b>아키(Aki)</b>입니다. 게임 개발과 마인크래프트 서버 운영, 앱 개발, 유튜브 콘텐츠를 만들고 있습니다.
   </p>
   <ul>
     <li><b>대표 프로젝트 — command-je:</b> 마인크래프트 JE 최신 버전 명령어 &amp; 게임룰 검색·비교 웹 툴</li>
@@ -60,7 +60,7 @@
     <td width="56%" valign="top">
 
 ```ts
-const uaaki = {
+const Aki = {
   role: ["Game Dev", "MC Server Ops", "App Dev", "YouTuber"],
   currently: "Building command-je & indie game",
   stack: {
@@ -109,7 +109,7 @@ const uaaki = {
     </td>
     <td width="46%" align="center" valign="middle">
       <a href="https://github.com/uaaki/command-je" target="_blank">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=uaaki&repo=command-je&bg_color=18181b&title_color=fbbf24&text_color=e4e4e7&icon_color=f59e0b&border_color=3f3f46&border_radius=0" alt="command-je repo card" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aki&repo=command-je&bg_color=18181b&title_color=fbbf24&text_color=e4e4e7&icon_color=f59e0b&border_color=3f3f46&border_radius=0" alt="command-je repo card" />
       </a>
     </td>
   </tr>
@@ -142,7 +142,3 @@ const uaaki = {
 </div>
 
 <br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181b,100:27272a&height=45&section=footer" width="100%" alt="footer" />
-</div>
